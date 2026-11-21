@@ -1,1 +1,2 @@
 - 2026-11-20: reviewed Python notes
+- 2026-11-21: reviewed Python notes
