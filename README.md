@@ -6,7 +6,7 @@
 python -m venv fastvenv
 ```
 
-## To activate the Virtual Environment:
+## To activate the Virtual Environment:-
 ```
 fastvenv\Scripts\activate.bat
 ```
